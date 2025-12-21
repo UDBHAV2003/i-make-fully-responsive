@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-body{
+        /* padding-inline: 9.84rem */
+        /* max-width: 1320px; */
+        max-width: min(1440px, 100%);
+
+        margin-inline: auto;
+        padding-inline: 1.5rem;
+}
+
+
+.top_sec{
+    display: flex;
+    align-items: center;   
+    justify-content: space-between; 
+    
+}
+
+.logo_name{
+    display: flex;
+   gap: 1rem;
+    align-items: center;
+}
+.head_section{
+    display: flex;
+    gap: 3.6rem;
+    font-size: 1.2rem;
+ 
+    align-items: center;
+}
+.head_section h4{
+    /* font-weight: 900; */
+    font-size: 1.2rem;
+}
+
+
+.login_btn {
+  padding: 8px 29px;
+  font-size: 1.1rem;
+  border: 2px solid rgb(255, 159, 48);
+  color: #f7702d;
+  
+  
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+
+.image{
+   width: 5rem;
+   
+}
+
+span{
+    color: #efa389;
+}
+
+.head_section span{
+    color: #f6b16b;
+}
+
+
+
+.hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      margin-top: 3rem;
+      padding-inline: 1.2rem;
+
+    }
+.hero span{
+    color: #ff8c94;
+
+}
+.hero h4{
+    margin-top:30px;
+    font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    
+}
+
+.hero .right{
+    background-color: #ff8c94;
+ 
+
+}
+
+ .hero .right img {
+  max-width: 100%;
+  height: auto;
+  transform: scaleX(-1);
+  /* transform: scaleX(-1.5); */
+
+}
+
+
+ 
+
+  
+
+
+.hero .left{
+    /* background-color: aqua; */
+    padding-right: 2.85rem;
+    /* padding-right: 2rem; */
+    
+    
+
+}
+
+.hero .left h1{
+    /* font-size: 2.65rem; */
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* display: flex;
+    justify-content: space-around;
+    flex-direction: column; */
+    line-height: 1.3;
+    padding-right: 1rem;
+
+
+}
+
+.hero .left h4{
+    font-size: 1.07rem;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
+   
+    line-height: 2;
+
+    margin-bottom: 30px;
+}
+
+.talk{
+    display: flex;
+    align-items: center;
+    /* justify-content: space-between; */
+ 
+   gap: 1.2rem;
+   flex-wrap: wrap;
+    
+}
+
+
+.talk .child_talk{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 50px;
+    padding-inline: 15px;
+    padding-block: 0.37rem;
+    font-size: 1.4rem;
+    margin-right: 10px;
+    font-weight: 800;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #ffffff;
+   
+    background-color:#ff8c94;
+}
+
+.child_talk i{
+    margin-left: 20px;
+
+}
+
+.play{
+    /* background-color: #ff8c94; */
+    color: #b0b0b0;
+    display: flex;
+    align-items: center;
+    /* gap: 0.2rem; */
+    
+    border-radius: 50px;
+
+    margin-right: 10px;
+    font-weight: 800;
+}
+
+.play i{
+    color: #f7702d;
+    font-size:2.29rem; 
+    margin-right: 0.7rem;
+    
+}
+.play p{
+    font-size: 1.19rem;
+}
+
+.before_footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    /* margin-top: 1.3rem; */
+    font-weight: 700;
+    
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+   /* ********************** responsive view ***************************** */
+   
+
+
+   /* Hide menu icon in desktop */
+.menu_icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+/* Mobile Menu (Hidden by default) */
+.mobile_menu {
+  display: none;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: white;
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 70%;
+  padding: 2rem 1.5rem;
+  box-shadow: -5px 5px 20px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.mobile_menu h4 {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.mobile_login {
+  margin-top: 1rem;
+}
+
+/* ----- Mobile View ----- */

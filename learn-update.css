@@ -1,0 +1,238 @@
+/* =======================
+   RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =======================
+   GLOBAL
+======================= */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-body {
+        max-width: min(1440px, 100%);
+
+        margin-inline: auto;
+  padding-inline: clamp(1rem, 2vw, 2.5rem);
+}
+
+/* =======================
+   HEADER
+======================= */
+.top_sec {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo_name {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.logo_name h2 {
+  font-size: 1.8rem;
+}
+
+.image {
+  width: 5rem;
+}
+
+.head_section {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.2rem, 3vw, 3.6rem);
+  font-size: 1.2rem;
+}
+
+.head_section h4 {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.login_btn {
+  padding: clamp(6px, 1vw, 8px) clamp(20px, 3vw, 29px);
+  font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+  border: 2px solid rgb(255, 159, 48);
+  color: #f7702d;
+  border-radius: 50px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* =======================
+   COLORS
+======================= */
+span {
+  color: #efa389;
+}
+
+.head_section span {
+  color: #f6b16b;
+}
+
+/* =======================
+   HERO SECTION
+======================= */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  align-items: center;
+  margin-top: 3.23rem;
+  padding-inline: clamp(1rem, 3vw, 3rem);
+  gap: 2rem;
+}
+
+.hero span {
+  color: #ff8c94;
+}
+
+.hero .left {
+  padding-right: clamp(0rem, 2vw, 2.85rem);
+}
+
+.hero .left h1 {
+  font-size: clamp(1.9rem, 3vw, 2.65rem);
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  line-height: 1.3;
+}
+
+.hero .left h4 {
+  margin-top: 30px;
+  font-size: clamp(0.95rem, 1.4vw, 1.07rem);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 2;
+  margin-bottom: 30px;
+}
+
+.hero .right {
+  display: flex;
+  justify-content: center;
+}
+
+.hero .right img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  transform: scaleX(-1);
+}
+
+/* =======================
+   CTA / TALK
+======================= */
+.talk {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.child_talk {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 50px;
+  padding: 0.4rem 1.2rem;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  font-weight: 800;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  color: #ffffff;
+  background-color: #ff8c94;
+  cursor: pointer;
+}
+
+.child_talk i {
+  margin-left: 0.8rem;
+}
+
+.play {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 800;
+  color: #b0b0b0;
+  cursor: pointer;
+}
+
+.play i {
+  color: #f7702d;
+  font-size: clamp(1.8rem, 3vw, 2.29rem);
+}
+
+.play p {
+  font-size: clamp(1rem, 2vw, 1.19rem);
+}
+
+/* =======================
+   FOOTER TEXT
+======================= */
+.before_footer {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: clamp(1.2rem, 4vw, 2rem);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+/* =======================
+   MOBILE MENU
+======================= */
+.menu_icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.mobile_menu {
+  display: none;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: white;
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 70%;
+  padding: 2rem 1.5rem;
+  box-shadow: -5px 5px 20px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.mobile_menu h4 {
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.mobile_login {
+  margin-top: 1rem;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+  .head_section {
+    display: none;
+  }
+
+  .menu_icon {
+    display: block;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .talk {
+    justify-content: center;
+  }
+}
